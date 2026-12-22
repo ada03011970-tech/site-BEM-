@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bem.159-194-231-180.sslip.io/sitemap.xml
+Sitemap: https://bem-site-delta.vercel.app/sitemap.xml
